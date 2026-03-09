@@ -1,0 +1,3 @@
+Nombre: Miguel, Edad: 22, Carrera: Ingeniería
+Nombre: Ana, Edad: 20, Carrera: Matemáticas
+Nombre: Miguel, Edad: 22, Carrera: Física
